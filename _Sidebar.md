@@ -3,6 +3,7 @@
 * [What Lockstep is](Home)
 * [Installing](installing)
 * [Troubleshooting](troubleshooting)
+* [What is not done](not-done)
 * [The paradigm](paradigm)
 * [Tutorial: your first piece of music](tutorial)
 * [Glossary](glossary)

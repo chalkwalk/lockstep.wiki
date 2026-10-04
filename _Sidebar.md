@@ -3,6 +3,12 @@
 * [What Lockstep is](Home)
 * [Installing](installing)
 * [Troubleshooting](troubleshooting)
+* [The paradigm](paradigm)
+* [Tutorial: your first piece of music](tutorial)
+* [Glossary](glossary)
+* [Feature reference](reference)
+* [Implemented vs. planned](status)
+* [Gesture tree](gestures)
 
 ---
 
